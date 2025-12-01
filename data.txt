@@ -1,0 +1,40 @@
+----- NEW REGISTRATION -----
+Name   : Milanraj
+Email  : milan123@gmail.com
+Phone  : 9901015231
+Course : Electronics
+Gender : Male
+Address: vcxrx
+Timestamp: 2025-11-30 07:29:16
+-----------------------------
+
+----- NEW REGISTRATION -----
+Name   : Pallavi
+Email  : pallaviganiga@gmail.com
+Phone  : 8282999685
+Course : Computer Science
+Gender : Female
+Address: Udupi
+Timestamp: 2025-11-30 07:30:00
+-----------------------------
+
+----- NEW REGISTRATION -----
+Name   : Sahana
+Email  : sahanasuj@gmail.com
+Phone  : 9696858523
+Course : Electronics
+Gender : Female
+Address: evsbvsf
+Timestamp: 2025-11-30 07:30:35
+-----------------------------
+
+----- NEW REGISTRATION -----
+Name   : Priya Lakshmi
+Email  : ganigaoriyalakshmi@gmail.com
+Phone  : 8147084093
+Course : Computer Science
+Gender : Female
+Address: Bangalore
+Timestamp: 2025-11-30 07:33:29
+-----------------------------
+
